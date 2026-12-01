@@ -1,0 +1,45 @@
+.pele {
+  --pele-bg: #ffffff; --pele-fg: #1d1f24; --pele-muted: #4c5059; --pele-line: #1d1f24;
+  --pele-surface: #fff27a; --pele-surface-alt: transparent; --pele-border: transparent;
+  --pele-font: "Shantell Sans", "Trebuchet MS", sans-serif;
+  background: var(--pele-bg);
+}
+.pele .pele-edges { filter: url(#hl-line); stroke-width: 1.8px; }
+.pele .pele-edges .pele-marker { stroke: none; }
+.pele .pele-edge-label rect { fill-opacity: 0.88; }
+.pele .pele-edge-label text { fill: var(--pele-muted); }
+.pele .pele-cluster rect, .pele .pele-cluster > path { fill: none !important; stroke: none !important; }
+.pele .pele-node rect { stroke: none; filter: url(#hl-swipe); mix-blend-mode: multiply; }
+.pele .blue rect { fill: #8fdcff; }
+.pele .orange rect { fill: #ffc98a; }
+.pele .purple rect { fill: #d8c2ff; }
+.pele .yellow rect { fill: #fff27a; }
+.pele .teal rect { fill: #9fecd8; }
+.pele .tan rect { fill: #e8d6b8; }
+.pele .pink rect { fill: #ffbfe0; }
+.pele .breaks rect { fill: #ff9db0 !important; stroke: none !important; }
+.pele .breaks text { fill: #1d1f24 !important; }
+.pele .mayBreak rect { fill: #ffb38a !important; stroke: none !important; }
+.pele .mayBreak text { fill: #1d1f24 !important; }
+.pele .bugPath rect { stroke: #1a66d6 !important; stroke-width: 2.5px !important; }
+.pele .repeats rect { stroke: #8a2fd0 !important; stroke-width: 2.5px !important; stroke-dasharray: 6 3; }
+@media (prefers-color-scheme: dark) {
+  .pele {
+    --pele-bg: #17191d; --pele-fg: #f4f5f7; --pele-muted: #c0c4cc; --pele-line: #e6e8ec;
+    --pele-surface: #5f5612;
+  }
+  .pele .pele-node rect { mix-blend-mode: normal; }
+  .pele .blue rect { fill: #135a7c; }
+  .pele .orange rect { fill: #6e3f12; }
+  .pele .purple rect { fill: #4a3480; }
+  .pele .yellow rect { fill: #5f5612; }
+  .pele .teal rect { fill: #125a50; }
+  .pele .tan rect { fill: #55452c; }
+  .pele .pink rect { fill: #7a2a58; }
+  .pele .breaks rect { fill: #8c2a41 !important; }
+  .pele .breaks text { fill: #ffffff !important; }
+  .pele .mayBreak rect { fill: #7c431a !important; }
+  .pele .mayBreak text { fill: #ffffff !important; }
+  .pele .bugPath rect { stroke: #5fa8ff !important; }
+  .pele .repeats rect { stroke: #c58cff !important; }
+}

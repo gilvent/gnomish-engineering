@@ -1,0 +1,30 @@
+.pele {
+  --pele-bg: #ffffff; --pele-fg: #1f2328; --pele-muted: #59636e; --pele-line: #6e7781;
+  --pele-surface: #f6f8fa; --pele-surface-alt: #fbfcfd; --pele-border: #c8d1da;
+  --pele-accent: #0969da; --pele-radius: 8px;
+  --pele-font: "Inter", system-ui, sans-serif; --pele-font-mono: "JetBrains Mono", monospace;
+  background: var(--pele-bg);
+}
+.pele .pele-node :is(rect, path, polygon, circle, ellipse) { stroke-width: 1.2px; }
+.pele .pele-edges { stroke-width: 1.4px; }
+.pele .pele-edge-label text { fill: var(--pele-muted); }
+.pele .pele-cluster rect, .pele .pele-cluster > path { stroke-dasharray: 4 3; }
+.pele .pele-cluster-label text { font-weight: 600; }
+.pele .blue :is(rect, path, polygon, circle, ellipse) { fill: #ddf4ff !important; stroke: #54aeff !important; }
+.pele .green :is(rect, path, polygon, circle, ellipse) { fill: #dafbe1 !important; stroke: #4ac26b !important; }
+.pele .orange :is(rect, path, polygon, circle, ellipse) { fill: #fff1e5 !important; stroke: #fb8f44 !important; }
+.pele .purple :is(rect, path, polygon, circle, ellipse) { fill: #fbefff !important; stroke: #c297ff !important; }
+.pele .red :is(rect, path, polygon, circle, ellipse) { fill: #ffebe9 !important; stroke: #ff8182 !important; }
+.pele .gray :is(rect, path, polygon, circle, ellipse) { fill: #eaeef2 !important; stroke: #8c959f !important; }
+@media (prefers-color-scheme: dark) {
+  .pele {
+    --pele-bg: #0d1117; --pele-fg: #e6edf3; --pele-muted: #9198a1; --pele-line: #8b949e;
+    --pele-surface: #161b22; --pele-surface-alt: #10151c; --pele-border: #3d444d; --pele-accent: #4493f8;
+  }
+  .pele .blue :is(rect, path, polygon, circle, ellipse) { fill: #0c2d6b !important; stroke: #1f6feb !important; }
+  .pele .green :is(rect, path, polygon, circle, ellipse) { fill: #04260f !important; stroke: #238636 !important; }
+  .pele .orange :is(rect, path, polygon, circle, ellipse) { fill: #3d1d00 !important; stroke: #bd561d !important; }
+  .pele .purple :is(rect, path, polygon, circle, ellipse) { fill: #271052 !important; stroke: #8957e5 !important; }
+  .pele .red :is(rect, path, polygon, circle, ellipse) { fill: #42110f !important; stroke: #da3633 !important; }
+  .pele .gray :is(rect, path, polygon, circle, ellipse) { fill: #21262d !important; stroke: #6e7681 !important; }
+}

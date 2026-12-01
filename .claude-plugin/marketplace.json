@@ -13,6 +13,11 @@
       "name": "token-furnace",
       "source": "./token-furnace",
       "description": "A furnace above the prompt that burns hotter as the context window fills"
+    },
+    {
+      "name": "experimental-kits",
+      "source": "./experimental-kits",
+      "description": "Experimental skills that are still being tried out, starting with Mermaid-to-SVG diagram rendering."
     }
   ]
 }

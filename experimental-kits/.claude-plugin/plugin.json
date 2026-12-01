@@ -1,0 +1,8 @@
+{
+  "name": "experimental-kits",
+  "description": "Experimental skills that are still being tried out, starting with Mermaid-to-SVG diagram rendering.",
+  "author": {
+    "name": "Alvaro"
+  },
+  "repository": "https://github.com/gilvent/gnomish-engineering"
+}

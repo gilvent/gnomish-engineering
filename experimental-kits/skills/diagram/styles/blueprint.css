@@ -1,0 +1,20 @@
+.pele {
+  --pele-bg: #0f3b6f; --pele-fg: #f2f7ff; --pele-muted: #b9d3f2; --pele-line: #e8f1ff;
+  --pele-surface: #134a88; --pele-surface-alt: #114279; --pele-border: #e8f1ff;
+  --pele-accent: #ffd166; --pele-radius: 0px;
+  --pele-font: "JetBrains Mono", monospace; --pele-font-mono: "JetBrains Mono", monospace;
+  background-color: var(--pele-bg);
+  background-image:
+    linear-gradient(rgba(232, 241, 255, 0.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(232, 241, 255, 0.07) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+.pele .pele-node :is(rect, path, polygon, circle, ellipse) { stroke-width: 1.5px; }
+.pele .pele-edges { stroke-width: 1.3px; }
+.pele .pele-edge-label rect { fill: var(--pele-bg) !important; }
+.pele .pele-edge-label text { fill: var(--pele-muted); }
+.pele .pele-cluster rect, .pele .pele-cluster > path { fill: none !important; stroke-dasharray: 6 4; }
+.pele .pele-cluster-label text { text-transform: uppercase; letter-spacing: 0.08em; }
+.pele .accent :is(rect, path, polygon, circle, ellipse) { stroke: #ffd166 !important; stroke-width: 2px !important; }
+.pele .muted :is(rect, path, polygon, circle, ellipse) { stroke-dasharray: 4 3 !important; fill: none !important; }
+.pele .warn :is(rect, path, polygon, circle, ellipse) { stroke: #ff7a7a !important; stroke-width: 2px !important; }
